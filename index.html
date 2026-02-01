@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-powered HR People Analytics platform that automatically builds analytics dashboards from your HR data. Upload data, set goals, get instant insights.">
+    <title>HR People Analytics - AI-Powered Analytics Dashboards</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon">🚀</span>
+                    <span>HR People Analytics, Rebuilt by AI</span>
+                </div>
+                <h1 class="hero-title">
+                    Upload your HR data.<br>
+                    Tell us your goal.<br>
+                    <span class="gradient-text">Get a complete analytics dashboard — instantly.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    HR Raw 파일과 분석 목적만 입력하면<br>
+                    AI가 대시보드 구조 추천 → KPI & 차트 생성 → 편집 가능한 분석 화면까지 자동으로 만듭니다.
+                </p>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <span class="check-icon">👉</span>
+                        <span>No SQL</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="check-icon">👉</span>
+                        <span>No BI setup</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="check-icon">👉</span>
+                        <span>No analytics expertise required</span>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <button class="btn btn-primary" onclick="scrollToSection('how-it-works')">Start with Data Upload</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('examples')">View Sample Goals</button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decoration"></div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="problem-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">❗</span>
+                <h2>The Problem</h2>
+            </div>
+            <h3 class="problem-headline">
+                HR teams are drowning in data.<br>
+                But <span class="highlight-text">starving for insights.</span>
+            </h3>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-emoji">📊</div>
+                    <p>엑셀 파일은 수십 개</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-emoji">⏰</div>
+                    <p>분석할 시간은 없음</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-emoji">❓</div>
+                    <p>무엇부터 봐야 할지도 모름</p>
+                </div>
+            </div>
+            <div class="result-section">
+                <p class="result-label">결과는?</p>
+                <div class="result-items">
+                    <div class="result-item">➡ 보고서는 느리고</div>
+                    <div class="result-item">➡ 인사이트는 얕고</div>
+                    <div class="result-item">➡ 의사결정은 감에 의존</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section id="mission" class="mission-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">🎯</span>
+                <h2>Our Mission</h2>
+            </div>
+            <h3 class="mission-headline">Make HR analytics effortless.</h3>
+            <p class="mission-subtext">누구나 데이터 과학자처럼 분석할 수 있도록</p>
+            <div class="mission-grid">
+                <div class="mission-card">
+                    <div class="mission-icon">✔</div>
+                    <p>무엇을 분석해야 하는지 설계하고</p>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-icon">✔</div>
+                    <p>가장 설득력 있는 대시보드 구조를 만들고</p>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-icon">✔</div>
+                    <p>바로 실행 가능한 인사이트까지 제공합니다</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Users Section -->
+    <section id="users" class="users-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">👥</span>
+                <h2>Built For</h2>
+            </div>
+            <div class="users-grid">
+                <div class="user-card">
+                    <div class="user-icon">🧾</div>
+                    <h3>HR Practitioners</h3>
+                    <p>"엑셀은 익숙하지만 분석툴은 어려운 분들"</p>
+                    <div class="user-benefit">
+                        Upload your data and get instant insights without complex tools
+                    </div>
+                </div>
+                <div class="user-card">
+                    <div class="user-icon">📊</div>
+                    <h3>People Analytics Experts</h3>
+                    <p>"추천 구조를 빠르게 커스터마이즈하고 싶은 분들"</p>
+                    <div class="user-benefit">
+                        Customize AI-recommended dashboards with no-code editing
+                    </div>
+                </div>
+                <div class="user-card">
+                    <div class="user-icon">📈</div>
+                    <h3>Leaders & Executives</h3>
+                    <p>"한 화면에서 핵심 KPI와 인사이트를 보고 싶은 분들"</p>
+                    <div class="user-benefit">
+                        View key metrics and actionable insights in one dashboard
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">⚡</span>
+                <h2>How It Works</h2>
+            </div>
+            <div class="workflow-steps">
+                <div class="workflow-step">
+                    <div class="step-number">1️⃣</div>
+                    <div class="step-content">
+                        <h3>Upload Your HR Data</h3>
+                        <p class="step-description">CSV 또는 Excel 파일 업로드</p>
+                        <div class="step-details">
+                            <p>AI가 즉시:</p>
+                            <ul>
+                                <li>데이터 요약 생성</li>
+                                <li>컬럼 자동 인식</li>
+                                <li>가능한 분석 목적 추천</li>
+                            </ul>
+                            <div class="step-quote">"이 데이터로 이런 분석이 가능합니다"</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="workflow-step">
+                    <div class="step-number">2️⃣</div>
+                    <div class="step-content">
+                        <h3>Tell Us Your Goal</h3>
+                        <p class="step-description">자연어로 입력:</p>
+                        <div class="step-examples">
+                            <div class="example-tag">"부서별 퇴사 원인 분석"</div>
+                            <div class="example-tag">"직급별 보상 격차"</div>
+                            <div class="example-tag">"성과 높은 그룹 특징"</div>
+                        </div>
+                        <div class="step-quote">AI가 목표를 이해하고 최적의 대시보드 구조를 설계</div>
+                    </div>
+                </div>
+
+                <div class="workflow-step">
+                    <div class="step-number">3️⃣</div>
+                    <div class="step-content">
+                        <h3>Get an Instant Dashboard</h3>
+                        <p class="step-description">자동 생성:</p>
+                        <div class="step-features">
+                            <div class="feature-badge">✅ KPI 요약</div>
+                            <div class="feature-badge">✅ 비교 차트</div>
+                            <div class="feature-badge">✅ 트렌드 그래프</div>
+                            <div class="feature-badge">✅ 필터 & 드릴다운</div>
+                        </div>
+                        <div class="step-quote">바로 분석 시작</div>
+                    </div>
+                </div>
+
+                <div class="workflow-step">
+                    <div class="step-number">4️⃣</div>
+                    <div class="step-content">
+                        <h3>Edit Freely (No Code)</h3>
+                        <p class="step-description">드래그 & 클릭으로:</p>
+                        <div class="edit-options">
+                            <div class="edit-option">• 차트 타입 변경</div>
+                            <div class="edit-option">• Metric 수정</div>
+                            <div class="edit-option">• By(차원) 변경</div>
+                            <div class="edit-option">• 집계 방식 변경</div>
+                            <div class="edit-option">• 레이아웃 이동</div>
+                        </div>
+                        <div class="step-quote">Reset 버튼으로 언제든 초기 구조 복원</div>
+                    </div>
+                </div>
+
+                <div class="workflow-step">
+                    <div class="step-number">5️⃣</div>
+                    <div class="step-content">
+                        <h3>Drop for Executive Insights</h3>
+                        <p class="step-description">차트를 👉 Executive Insights 영역으로 드래그</p>
+                        <div class="insights-features">
+                            <p>AI가 해당 차트 기준으로:</p>
+                            <div class="insight-items">
+                                <div class="insight-item">📌 Trend</div>
+                                <div class="insight-item">📌 Opportunity</div>
+                                <div class="insight-item">📌 Risk</div>
+                                <div class="insight-item">📌 Action Recommendation</div>
+                            </div>
+                        </div>
+                        <div class="step-quote">
+                            ✔ Refresh Insights 버튼 제공<br>
+                            ✔ 원하는 차트만 분석
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Example Dashboards Section -->
+    <section id="examples" class="examples-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">📊</span>
+                <h2>Example Dashboards</h2>
+            </div>
+            <div class="examples-grid">
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Attrition Analysis</h3>
+                    </div>
+                    <div class="example-content">
+                        <ul>
+                            <li>전체 퇴사율 KPI</li>
+                            <li>조직별 퇴사 비교</li>
+                            <li>월별 추이</li>
+                            <li>퇴사 사유 분포</li>
+                        </ul>
+                    </div>
+                    <div class="example-insight">
+                        ➡ "어디서 리스크가 커지고 있는지" 바로 확인
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Compensation & Performance</h3>
+                    </div>
+                    <div class="example-content">
+                        <ul>
+                            <li>직급별 연봉 분포</li>
+                            <li>성과 등급별 평균 보상</li>
+                            <li>격차 트렌드</li>
+                        </ul>
+                    </div>
+                    <div class="example-insight">
+                        ➡ 공정성 리스크 + 보상 전략 인사이트
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Recruiting Funnel</h3>
+                    </div>
+                    <div class="example-content">
+                        <ul>
+                            <li>지원 → 채용 전환율</li>
+                            <li>소스별 성과 비교</li>
+                            <li>병목 단계 식별</li>
+                        </ul>
+                    </div>
+                    <div class="example-insight">
+                        ➡ 효율적인 채용 전략 추천
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">🌟</span>
+                <h2>Core Capabilities</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h4>AI Goal Understanding</h4>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📂</div>
+                    <h4>Smart Data Recognition</h4>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📐</div>
+                    <h4>Auto Dashboard Design</h4>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h4>KPI & Chart Generation</h4>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🖱</div>
+                    <h4>No-Code Editing</h4>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📥</div>
+                    <h4>Drag-based Insights</h4>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🖼</div>
+                    <h4>Copy Charts as Images</h4>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h4>Reset & Refresh Controls</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Philosophy Section -->
+    <section id="philosophy" class="philosophy-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">🎨</span>
+                <h2>Designed for Focus</h2>
+            </div>
+            <div class="philosophy-grid">
+                <div class="philosophy-item">
+                    <div class="philosophy-check">✔</div>
+                    <span>단순한 플로우</span>
+                </div>
+                <div class="philosophy-item">
+                    <div class="philosophy-check">✔</div>
+                    <span>직관적인 편집</span>
+                </div>
+                <div class="philosophy-item">
+                    <div class="philosophy-check">✔</div>
+                    <span>친절한 안내</span>
+                </div>
+                <div class="philosophy-item">
+                    <div class="philosophy-check">✔</div>
+                    <span>최소 클릭</span>
+                </div>
+            </div>
+            <div class="philosophy-flow">
+                <span class="flow-step">Upload</span>
+                <span class="flow-arrow">→</span>
+                <span class="flow-step">Goal</span>
+                <span class="flow-arrow">→</span>
+                <span class="flow-step">Results</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">🙋</span>
+                <h2>Frequently Asked</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Q. 파일 없이도 사용할 수 있나요?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        아니요. 데이터 업로드 후에만 분석이 시작됩니다.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Q. 차트 수정할 때마다 인사이트가 바뀌나요?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        아니요. 원하는 차트를 드롭할 때만 인사이트가 생성됩니다.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Q. 추천된 차트로 다시 돌아갈 수 있나요?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        네. 각 차트마다 Reset 버튼이 있습니다.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Q. 이미지로 저장할 수 있나요?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        네. 차트만 깔끔하게 캡쳐됩니다.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="final-cta" class="final-cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Start Turning HR Data into Decisions</h2>
+                <div class="cta-benefits">
+                    <div class="cta-benefit">복잡한 분석툴 없이</div>
+                    <div class="cta-benefit">전문가 없이</div>
+                    <div class="cta-benefit">보고서 작업 없이</div>
+                </div>
+                <p class="cta-description">AI가 바로 분석 구조를 만들어드립니다.</p>
+                <div class="cta-steps">
+                    <div class="cta-step">👉 Upload your HR data</div>
+                    <div class="cta-step">👉 Set your goal</div>
+                    <div class="cta-step">👉 Get insights in minutes</div>
+                </div>
+                <button class="btn btn-primary btn-large" onclick="scrollToSection('hero')">Start with Data Upload</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
